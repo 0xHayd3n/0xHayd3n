@@ -14,7 +14,7 @@ I build practical developer tools, Model Context Protocol (MCP) infrastructure, 
 ### Published MCP & AI Agent Infrastructure
 | Project | Package / Traction | What It Solves |
 |---|---|---|
-| **[cPanel-MCP-Server](https://github.com/0xHayd3n/cPanel-MCP-Server)** | ![GitHub Repo stars](https://img.shields.io/github/stars/0xHayd3n/cPanel-MCP-Server?style=flat) | 164 MCP tools for managing cPanel hosting via AI assistants (DNS, email, databases, SSL, cron, backups, security). |
+| **[cPanel-MCP-Server](https://github.com/0xHayd3n/cPanel-MCP-Server)** | ![GitHub Repo stars](https://img.shields.io/github/stars/0xHayd3n/cPanel-MCP-Server?style=flat) ![npm](https://img.shields.io/npm/v/%400xhayd3n%2Fcpanel-mcp-server?label=npm) | 164 MCP tools for managing cPanel hosting via AI assistants (DNS, email, databases, SSL, cron, backups, security). |
 | **[Crabby](https://github.com/0xHayd3n/crabby)** | ![npm](https://img.shields.io/npm/v/crabby-mcp?label=crabby-mcp) | Automated UI usability lab (MCP + CLI) with **code-enforced evidence fencing** backed by WCAG 2.2, axe-core & IBM Equal Access. |
 | **[Anatomy](https://github.com/0xHayd3n/anatomy)** | ![npm](https://img.shields.io/npm/v/anatomy-cli?label=anatomy-cli) | `.anatomy` TOML + memory standard so AI agents cite repo rules & detect drift vs `HEAD` (~23× fewer input tokens, ~4× lower cost vs `/init`). |
 | **[mcp-reloader](https://github.com/0xHayd3n/mcp-reloader)** | ![npm](https://img.shields.io/npm/v/mcp-reloader?label=mcp-reloader) | Hot-reload supervisor for stdio MCP servers — rebuild & restart servers live via `tools/list_changed` without restarting the host. |
