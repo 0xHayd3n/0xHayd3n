@@ -22,9 +22,8 @@ I build practical developer tools, Model Context Protocol (MCP) infrastructure, 
 | **[pi-desktop-bridge](https://github.com/0xHayd3n/pi-desktop-bridge)** | Python + CI | Browser-tab Wayland desktop streaming + 11 MCP computer-use tools for controlling a Raspberry Pi over SSH. |
 | **[checkgate](https://github.com/0xHayd3n/checkgate)** | Python + MCP | Local verification caching and completion control for coding agents. |
 
-### Research, Desktop & Full-Stack Products
+### Research & Full-Stack Products
 - **[hanpipe](https://github.com/0xHayd3n/hanpipe)** — Empirical benchmark (121 pytest tests) measuring whether rendering Chinese (CJK) text as images saves Claude input tokens vs UTF-8 (finding ~3× token savings on Opus at ~5k chars/page, with break-even cost charts & contamination-walled reader subagents).
-- **[Gitplaces](https://github.com/0xHayd3n/Gitplaces)** — Local-first Electron + React + TypeScript + SQLite workbench for organizing GitHub repos, AI agents, MCP connectors, and `.anatomy` context files.
 - **[JobSearchOS](https://github.com/0xHayd3n/JobSearchOS)** — Zero-dependency Node.js career command center combining live multi-ATS discovery (Greenhouse, Ashby, Lever, HN), international visa/fit scoring, 1-click tailored PDF resume kits, and outreach CRM.
 
 ---
